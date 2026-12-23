@@ -1,0 +1,23 @@
+Credits for the animated street scene in the About section
+==========================================================
+
+3D models under Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Changes: scaled, repainted in part, lit, animated and rendered into a video.
+
+Cars
+- "2001 Crown Victoria Taxi Game Prop" by haoliu95 - https://sketchfab.com/3d-models/2429a825ff1646568e8e6e1453f9c501
+- "Range Rover Evoque" by minghau - https://sketchfab.com/3d-models/e0bb09118ab84fe0a0530bd0df2fd74a
+- "car for games unity" by shahabahmed - https://sketchfab.com/3d-models/4d9bbde680fe41349d7ad2b4672a720b
+- "BMW M3 E30" by Lexyc16 - https://sketchfab.com/3d-models/81e322dbf656444d861e53e8b402c1db
+
+Street
+- "Boston Dynamics Spot" by demetra_great - https://sketchfab.com/3d-models/efa829de9d414bb295ec12d2e8d6ff0f
+- "Starship Delivery Robot Model" by JackCondra - https://sketchfab.com/3d-models/4aef60939c3743cdbaece6b1e5bda21a
+- "Ice Cream Truck" by Koha.Ha - https://sketchfab.com/3d-models/57ba94f1def5409d8588a15d497e1368
+- "Newspaper Dispenser" by caboose3d - https://sketchfab.com/3d-models/a523551bcaf84aa8bdf63150a629b6a2
+- "Mailbox" by Raffey - https://sketchfab.com/3d-models/b96a14c5c5284835aee749bf888c2073
+- "Park Bench" by dutrabr98 - https://sketchfab.com/3d-models/84426d6537ac4cdc837d602ccabe7036
+- "Traffic Cones" by notanotherapocalypticco - https://sketchfab.com/3d-models/e03b1d2dfdc0416bb8324d15573ea60c
+
+People: Microsoft Rocketbox Avatar Library (MIT License).
+Textures, cafe furniture and hydrant: Poly Haven (CC0).
